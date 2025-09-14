@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FM Radio Player</title>
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .radio-player {
+      background: #222;
+      border: 4px solid #555;
+      border-radius: 12px;
+      padding: 20px;
+      width: 350px;
+      box-shadow: 0 0 10px #000;
+    }
+
+    h2 {
+      text-align: center;
+      color: #00ffc8;
+      margin-bottom: 20px;
+    }
+
+    .song-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+    }
+
+    .song-list li {
+      padding: 10px;
+      border-bottom: 1px solid #444;
+    }
+
+    .song-list li:last-child {
+      border-bottom: none;
+    }
+
+    .song-title {
+      font-weight: bold;
+      color: #fff;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="radio-player">
+    <h2>🎶 FM Radio Playlist</h2>
+
+    <ul class="song-list">
+      <li>
+        <div class="song-title">01. Summer Vibes</div>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+          Your browser does not support the audio tag.
+        </audio>
+      </li>
+      <li>
+        <div class="song-title">02. Chill Beat</div>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+          Your browser does not support the audio tag.
+        </audio>
+      </li>
+      <li>
+        <div class="song-title">03. Ambient Tune</div>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+          Your browser does not support the audio tag.
+        </audio>
+      </li>
+    </ul>
+  </div>
+</body>
+</html>
